@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security Reminder</title>
+<style>
+    /* Background styling with blurred light spots */
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: radial-gradient(circle at 20% 30%, rgba(255, 128, 128, 0.2), transparent 40%),
+                    radial-gradient(circle at 80% 70%, rgba(128, 200, 255, 0.2), transparent 40%),
+                    #0f172a;
+        background-size: cover;
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    /* Glassmorphism effect */
+    .container {
+        display: flex;
+        gap: 20px;
+        background: rgba(255, 255, 255, 0.05);
+        padding: 30px;
+        border-radius: 15px;
+        backdrop-filter: blur(15px);
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+        flex-wrap: wrap;
+        max-width: 900px;
+        width: 90%;
+    }
+
+    .content {
+        flex: 2;
+        min-width: 250px;
+    }
+
+    .warning {
+        flex: 1;
+        min-width: 200px;
+        text-align: center;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 10px;
+        padding: 20px;
+        backdrop-filter: blur(10px);
+    }
+
+    h1 {
+        font-size: 1.8em;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    p {
+        color: #cbd5e1;
+        font-size: 1em;
+        line-height: 1.6;
+    }
+
+    strong {
+        color: #fff;
+        font-weight: 600;
+    }
+
+    .footer {
+        position: absolute;
+        bottom: 15px;
+        font-size: 0.85em;
+        color: #94a3b8;
+        text-align: center;
+        width: 100%;
+    }
+
+    .icon {
+        font-size: 2.5em;
+        margin-bottom: 10px;
+        display: inline-block;
+        background: rgba(255, 255, 255, 0.08);
+        padding: 15px;
+        border-radius: 50%;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="content">
+        <h1>🔐 Security Reminder — Stay Safe Online</h1>
+        <p>Simple habits protect your data. Avoid connecting to unknown Wi-Fi.</p>
+        <div style="background: rgba(255,255,255,0.08); padding: 15px; border-radius: 8px; margin-top: 15px;">
+            <p><strong></strong> Do not connect to unknown Wi-Fi as it may lead to data theft or hacking.</p>
+            <p><strong></strong> Jangan menyambung ke Wi-Fi yang tidak diketahui kerana ia boleh mengakibatkan pencurian atau penggodaman data.</p>
+        </div>
+    </div>
+    <div class="warning">
+        <div class="icon">⚠️</div>
+        <p><strong>Warning</strong></p>
+        <p>If a Wi-Fi network seems unfamiliar, verify with the source through another channel or check the details before connecting.</p>
+    </div>
+</div>
+
+<div class="footer">Security reminders • Be aware of cybercrime</div>
+
+</body>
+</html>
